@@ -1,0 +1,85 @@
+{
+  "version": 2,
+  "skills": [
+    {
+      "name": "skhema-frame",
+      "path": "skhema-frame",
+      "description": "Frame the thing you can't articulate yet — a challenge, scope, policy, outcome, or decision.",
+      "category": "practice",
+      "capabilities": [
+        "challenge",
+        "scope",
+        "policy",
+        "outcome",
+        "decision"
+      ]
+    },
+    {
+      "name": "skhema-compose",
+      "path": "skhema-compose",
+      "description": "Break strategic questions into typed judgments and assemble them into a coherent strategy.",
+      "category": "practice",
+      "capabilities": [
+        "decompose",
+        "assemble",
+        "metrics-tree",
+        "options"
+      ]
+    },
+    {
+      "name": "skhema-calibrate",
+      "path": "skhema-calibrate",
+      "description": "Self-check an existing strategy: coherence, assumptions, language, freshness.",
+      "category": "practice",
+      "capabilities": [
+        "coherence",
+        "assumptions",
+        "language",
+        "freshness"
+      ]
+    },
+    {
+      "name": "skhema-pressure-test",
+      "path": "skhema-pressure-test",
+      "description": "Adversarial interrogation ritual — attack a strategy or decision the way reality will.",
+      "category": "practice",
+      "capabilities": [
+        "full-grill",
+        "decision-grill",
+        "pre-mortem"
+      ]
+    },
+    {
+      "name": "skhema-communicate",
+      "path": "skhema-communicate",
+      "description": "Make a strategy readily disseminable — right format, channel, and altitude per audience.",
+      "category": "practice",
+      "capabilities": [
+        "board-update",
+        "team-brief",
+        "decision-brief",
+        "audience-adaptation"
+      ]
+    },
+    {
+      "name": "skhema-operate",
+      "path": "skhema-operate",
+      "description": "Get any job done in the Skhema environment — CLI, Public API, MCP, elements, validation.",
+      "category": "environment",
+      "capabilities": [
+        "surfaces",
+        "auth",
+        "author-elements",
+        "navigate",
+        "validation-loop"
+      ]
+    },
+    {
+      "name": "skhema-setup",
+      "path": "skhema-setup",
+      "description": "Onboard a runtime into the Skhema environment: credential, skills, MCP registration.",
+      "category": "meta",
+      "capabilities": []
+    }
+  ]
+}
